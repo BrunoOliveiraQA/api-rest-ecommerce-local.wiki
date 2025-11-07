@@ -8,6 +8,7 @@
 - **[📋 Regras de Negócio](Regras-de-Negocio)** - Definições e validações do sistema
 - **[📖 Casos de Teste](Casos-de-Teste)** - User stories e cenários detalhados
 - **[🧪 Estratégias de Teste](Estrategias-de-Teste)** - Metodologias e abordagens aplicadas
+- **[🚀 Testes não Funcionais](Testes-não-Funcionais)** - Testes não funcionais aplicadas
 
 ### 🐛 **Qualidade e Melhorias**
 - **[🐛 Bugs Encontrados](Bugs-Encontrados)** - Problemas identificados e resoluções
