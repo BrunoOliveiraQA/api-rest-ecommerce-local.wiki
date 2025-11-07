@@ -604,29 +604,6 @@ Então:
 | **409** | Conflito | Email já cadastrado |
 | **500** | Erro interno | Falha no banco de dados |
 
-### 🧪 Testes de Erro Implementados
-
-```javascript
-describe('Tratamento de Erros', () => {
-  it('Deve retornar 400 para preço inválido', async () => {
-    const response = await request(app)
-      .post('/admin/products')
-      .set('Authorization', `Bearer ${adminToken}`)
-      .send({ nome: 'Teste', preco: -10 })
-    
-    expect(response.status).to.equal(400)
-    expect(response.body.message).to.include('Preço deve ser positivo')
-  })
-  
-  it('Deve retornar 401 para token inválido', async () => {
-    const response = await request(app)
-      .get('/cart')
-      .set('Authorization', 'Bearer token_invalido')
-    
-    expect(response.status).to.equal(401)
-  })
-})
-```
 
 ## Critérios de Aceitação
 
