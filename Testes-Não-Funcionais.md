@@ -74,7 +74,7 @@ k6 run --out html=report.html k6/login.test.js
 
 ---
 
-## 💡 Ideias de Novos Testes Não Funcionais
+## 💡 Ideias de Novos Testes
 
 ### 🔥 Testes de Carga e Performance
 
