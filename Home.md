@@ -15,7 +15,6 @@
 - **[Test Data Management](Test-Data-Management)** - Gestão de dados de teste
 - **[Helpers e Utilitários](Helpers-e-Utilitarios)** - Documentação dos helpers criados
 - **[Lições Aprendidas](Licoes-Aprendidas)** - Insights e aprendizados
-- **[Testes Não-Funcionais](Testes-Nao-Funcionais)** - Performance, Segurança, etc.
 - **[API Reference](API-Reference)** - Documentação completa da API
 - **[Troubleshooting](Troubleshooting)** - Soluções para problemas comuns
 
