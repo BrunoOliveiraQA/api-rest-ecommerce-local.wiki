@@ -18,7 +18,7 @@ Este documento detalha **todos os casos de teste** implementados na API de Cosm�
 
 | Métrica | Valor |
 |---------|-------|
-| **Total de Casos** | 47 testes |
+| **Total de Casos** | 54 testes |
 | **Cobertura** | 95%+ |
 | **Automação** | 100% funcionais |
 | **Status** | ✅ Todos passando |
