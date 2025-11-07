@@ -1,11 +1,11 @@
 # 🚀 Testes Não Funcionais
 
 ## 📋 Índice
-- [Sobre Testes Não Funcionais](#sobre)
+- [Sobre Testes Não Funcionais](#sobre-testes-não-funcionais)
 - [Testes Implementados](#testes-implementados)
 - [Como Executar](#como-executar)
 - [Ideias de Novos Testes](#ideias-de-novos-testes)
-- [Ferramentas Recomendadas](#ferramentas)
+- [Ferramentas Recomendadas](#ferramentas-recomendadas)
 
 ---
 
