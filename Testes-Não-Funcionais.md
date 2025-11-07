@@ -254,4 +254,3 @@ k6 run --out html=report.html k6/login.test.js
 ---
 
 **Última atualização:** Novembro 2025  
-**Mantido por:** Time de QA
