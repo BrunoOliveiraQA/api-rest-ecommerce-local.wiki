@@ -8,7 +8,6 @@
 - [Ferramentas Recomendadas](#%EF%B8%8F-ferramentas-recomendadas)
 - [Métricas Importantes](#-métricas-importantes)
 - [Roadmap de Testes](#-roadmap-de-testes)
-- [Contribuindo](#-contribuindo)
 - [Recursos Adicionais](#-recursos-adicionais)
 
 ---
