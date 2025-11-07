@@ -297,6 +297,4 @@ class ProdutoBuilder {
 
 **🎯 Objetivo**: Garantir qualidade através de testes abrangentes e automatizados
 
-**📝 Próximos Passos**: Implementar testes de performance com K6
-
 </div>
