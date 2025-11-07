@@ -585,15 +585,6 @@ STATUS: ⚠️ Não implementado
 
 ---
 
-## 🔗 Páginas Relacionadas
-
-- **[Casos de Teste](Casos-de-Teste)** - Validação das regras através de testes
-- **[User Stories](Casos-de-Teste#user-stories-completas)** - Perspectiva do usuário
-- **[Estratégias de Teste](Estrategias-de-Teste)** - Como testar as regras
-- **[API Endpoints](../../api-docs)** - Implementação técnica
-
----
-
 <div align="center">
 
 **📋 Objetivo**: Definir claramente as regras que governam o sistema
