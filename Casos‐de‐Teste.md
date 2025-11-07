@@ -662,15 +662,6 @@ Para que uma funcionalidade seja considerada **pronta**, deve atender:
 
 ---
 
-## 🔗 Páginas Relacionadas
-
-- **[Estratégias de Teste](Estrategias-de-Teste)** - Metodologias e abordagens
-- **[Bugs Encontrados](Bugs-Encontrados)** - Problemas identificados
-- **[Melhorias Propostas](Melhorias-Propostas)** - Evoluções planejadas
-- **[Análise Root Cause](Analise-Root-Cause)** - Investigação de problemas
-
----
-
 <div align="center">
 
 **🎯 Objetivo**: Garantir qualidade através de testes abrangentes e bem documentados
