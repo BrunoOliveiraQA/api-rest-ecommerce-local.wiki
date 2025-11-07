@@ -11,18 +11,11 @@
 - **[🚀 Testes não Funcionais](Testes-não-Funcionais)** - Testes não funcionais aplicadas
 - **[🔐 Configuração do MySQL](Configuração-do-ambiente-MySQL)** - Configuração do Ambiente MySQL
 
-### 🐛 **Qualidade e Melhorias**
-- **[🐛 Bugs Encontrados](Bugs-Encontrados)** - Problemas identificados e resoluções
-- **[🔍 Análise Root Cause](Analise-Root-Cause)** - Investigação de causas fundamentais
-- **[🚀 Melhorias Propostas](Melhorias-Propostas)** - Roadmap de evoluções
-
 ### � **Páginas Futuras** (Expansão da Wiki)
 - **[Test Data Management](Test-Data-Management)** - Gestão de dados de teste
 - **[Helpers e Utilitários](Helpers-e-Utilitarios)** - Documentação dos helpers criados
 - **[Lições Aprendidas](Licoes-Aprendidas)** - Insights e aprendizados
 - **[Testes Não-Funcionais](Testes-Nao-Funcionais)** - Performance, Segurança, etc.
-- **[Automação Avançada](Automacao-Avancada)** - CI/CD e automação
-- **[Configuração do Ambiente](Configuracao-Ambiente)** - Setup completo
 - **[API Reference](API-Reference)** - Documentação completa da API
 - **[Troubleshooting](Troubleshooting)** - Soluções para problemas comuns
 
