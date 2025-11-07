@@ -183,26 +183,6 @@ Se a API não conectar:
 
 ---
 
-## 🛡️ Notas de segurança
-
-- Não commit secrets reais; use GitHub Secrets no CI/CD
-- Privilégios mínimos em produção (evitar `root`)
-- Rotacione senhas periodicamente
-- Restrinja acessos (firewall, redes privadas)
-
----
-
-## ⚙️ CI/CD (referência)
-
-O workflow em `.github/workflows/ci.yml` sobe MySQL no runner, exporta variáveis e executa:
-- Setup do banco (schema + seeds)
-- Startup da API e health check
-- Testes automatizados
-
-Se você alterar nomes/credenciais, mantenha o CI em sincronia.
-
----
-
 ## 📚 Recursos
 
 - MySQL Docs: https://dev.mysql.com/doc/
@@ -211,4 +191,4 @@ Se você alterar nomes/credenciais, mantenha o CI em sincronia.
 
 ---
 
-> Última atualização: Nov/2025 · Mantenedor: QA
+> Última atualização: Nov/2025
