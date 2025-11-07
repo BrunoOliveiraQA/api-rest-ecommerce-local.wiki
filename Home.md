@@ -38,7 +38,7 @@ Cada página da wiki contém informações específicas e links para páginas re
 
 ### Contribuindo
 Para sugerir melhorias na documentação:
-1. Abra uma [Issue](https://github.com/BrunoOliveiraQA/ppp-cosmeticos-api/issues)
+1. Abra uma [Issue](https://github.com/BrunoOliveiraQA/api-rest-ecommerce-local/issues)
 2. Use o label `documentation`
 3. Descreva a melhoria proposta
 
@@ -46,10 +46,10 @@ Para sugerir melhorias na documentação:
 
 ## 🔗 Links Rápidos
 
-- **[📊 Issues (Bugs)](https://github.com/BrunoOliveiraQA/ppp-cosmeticos-api/issues)**
-- **[📋 Projects](https://github.com/BrunoOliveiraQA/ppp-cosmeticos-api/projects)**
-- **[🔄 Actions](https://github.com/BrunoOliveiraQA/ppp-cosmeticos-api/actions)**
-- **[📖 README Principal](https://github.com/BrunoOliveiraQA/ppp-cosmeticos-api)**
+- **[📊 Issues (Bugs)](https://github.com/BrunoOliveiraQA/api-rest-ecommerce-local/issues)**
+- **[📋 Projects](https://github.com/BrunoOliveiraQA/api-rest-ecommerce-local/projects)**
+- **[🔄 Actions](https://github.com/BrunoOliveiraQA/api-rest-ecommerce-local/actions)**
+- **[📖 README Principal](https://github.com/BrunoOliveiraQA/api-rest-ecommerce-local)**
 
 ---
 
