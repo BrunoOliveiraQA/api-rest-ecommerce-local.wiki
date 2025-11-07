@@ -7,6 +7,7 @@
 - [Matriz de Autorização](#matriz-de-autorização)
 - [Validações de Dados](#validações-de-dados)
 - [Fluxos de Processo](#fluxos-de-processo)
+- [Exceções e Casos Especiais](#exceções-e-casos-especiais)
 
 ## Visão Geral
 
