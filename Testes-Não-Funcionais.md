@@ -196,21 +196,13 @@ k6 run --out html=report.html k6/login.test.js
 
 ### Performance Testing
 - **K6** - Ferramenta atual (✅ implementada)
-- **Artillery** - Alternativa com foco em CI/CD
 - **JMeter** - Solução enterprise completa
-- **Locust** - Python-based, altamente customizável
 
 ### Security Testing
-- **OWASP ZAP** - Scanner de vulnerabilidades
-- **Burp Suite** - Proxy para análise de segurança
-- **SQLMap** - Detecção de SQL injection
 - **Postman** - Collection de testes de segurança
 
 ### Monitoring
 - **Grafana + Prometheus** - Métricas em tempo real
-- **New Relic** - APM completo
-- **DataDog** - Observabilidade full-stack
-
 ---
 
 ## 📈 Métricas Importantes
@@ -254,24 +246,10 @@ k6 run --out html=report.html k6/login.test.js
 
 ---
 
-## 🤝 Contribuindo
-
-Quer adicionar novos testes? Siga estas diretrizes:
-
-1. **Crie arquivo** em `k6/nome-teste.test.js`
-2. **Documente cenário** e métricas esperadas
-3. **Adicione ao README** na seção apropriada
-4. **Teste localmente** antes de commitar
-5. **Abra PR** com descrição detalhada
-
----
-
 ## 📚 Recursos Adicionais
 
 - [Documentação K6](https://k6.io/docs/)
 - [Melhores Práticas de Performance Testing](https://k6.io/docs/testing-guides/test-types/)
-- [OWASP Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
-- [12 Factor App](https://12factor.net/)
 
 ---
 
