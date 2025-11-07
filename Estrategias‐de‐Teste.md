@@ -279,7 +279,7 @@ class ProdutoBuilder {
 ### 📊 Métricas de Qualidade
 
 - **Cobertura de Código**: 95%+
-- **Cenários Cobertos**: 47 casos de teste
+- **Cenários Cobertos**: 54 casos de teste
 - **Automação**: 100% dos testes funcionais
 - **Bugs Encontrados**: 12 identificados
 - **Tempo de Execução**: ~8.5 segundos
