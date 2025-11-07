@@ -293,15 +293,6 @@ class ProdutoBuilder {
 
 ---
 
-## 🔗 Páginas Relacionadas
-
-- **[Casos de Teste](Casos-de-Teste)** - Documentação detalhada dos cenários
-- **[Bugs Encontrados](Bugs-Encontrados)** - Lista de bugs identificados
-- **[Helpers e Utilitários](Helpers-e-Utilitarios)** - Documentação dos helpers
-- **[Testes Não-Funcionais](Testes-Nao-Funcionais)** - Performance e segurança
-
----
-
 <div align="center">
 
 **🎯 Objetivo**: Garantir qualidade através de testes abrangentes e automatizados
