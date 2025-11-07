@@ -9,7 +9,7 @@
 
 ---
 
-## 📖 Sobre
+## 📖 Sobre Testes Não Funcionais
 
 Testes não funcionais validam aspectos como **performance**, **segurança**, **carga** e **confiabilidade** da API, garantindo que o sistema atenda aos requisitos de qualidade além da funcionalidade básica.
 
@@ -70,7 +70,7 @@ k6 run --out html=report.html k6/login.test.js
 
 ---
 
-## 💡 Ideias de Novos Testes Não Funcionais
+## 💡 Ideias de Novos Testes
 
 ### 🔥 Testes de Carga e Performance
 
