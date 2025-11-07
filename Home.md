@@ -9,7 +9,7 @@
 - **[📖 Casos de Teste](Casos-de-Teste)** - User stories e cenários detalhados
 - **[🧪 Estratégias de Teste](Estrategias-de-Teste)** - Metodologias e abordagens aplicadas
 - **[🚀 Testes não Funcionais](Testes-não-Funcionais)** - Testes não funcionais aplicadas
-- **[🔐 Configuração do MySQL](Configuração-do-MySQL)** - Configuração do Ambiente MySQL
+- **[🔐 Configuração do MySQL](Configuração-do-ambiente-MySQL)** - Configuração do Ambiente MySQL
 
 ### 🐛 **Qualidade e Melhorias**
 - **[🐛 Bugs Encontrados](Bugs-Encontrados)** - Problemas identificados e resoluções
