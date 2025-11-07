@@ -1,15 +1,19 @@
 # 🚀 Testes Não Funcionais
 
 ## 📋 Índice
-- [Sobre Testes Não Funcionais](#sobre-testes-não-funcionais)
-- [Testes Implementados](#testes-implementados)
-- [Como Executar](#como-executar)
-- [Ideias de Novos Testes](#ideias-de-novos-testes)
-- [Ferramentas Recomendadas](#ferramentas-recomendadas)
+- [Sobre Testes Não Funcionais](#-sobre)
+- [Testes Implementados](#-testes-implementados)
+- [Como Executar](#-como-executar)
+- [Ideias de Novos Testes](#-ideias-de-novos-testes)
+- [Ferramentas Recomendadas](#%EF%B8%8F-ferramentas-recomendadas)
+- [Métricas Importantes](#-métricas-importantes)
+- [Roadmap de Testes](#-roadmap-de-testes)
+- [Contribuindo](#-contribuindo)
+- [Recursos Adicionais](#-recursos-adicionais)
 
 ---
 
-## 📖 Sobre Testes Não Funcionais
+## 📖 Sobre
 
 Testes não funcionais validam aspectos como **performance**, **segurança**, **carga** e **confiabilidade** da API, garantindo que o sistema atenda aos requisitos de qualidade além da funcionalidade básica.
 
@@ -70,7 +74,7 @@ k6 run --out html=report.html k6/login.test.js
 
 ---
 
-## 💡 Ideias de Novos Testes
+## 💡 Ideias de Novos Testes Não Funcionais
 
 ### 🔥 Testes de Carga e Performance
 
